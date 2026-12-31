@@ -1,9 +1,9 @@
 # GMAP_search
 
 ![Maintenance](https://img.shields.io/maintenance/yes/2026?style=for-the-badge) <!--
-![GitHub Release Date](https://img.shields.io/github/release-date/sebdvvv/GMap_search_widget?style=for-the-badge)
---> ![GitHub Releases (by Release)](https://img.shields.io/github/downloads/sebdvvv/GMap_search_widget/total?style=for-the-badge)
-![GitHub Releases](https://img.shields.io/github/downloads/sebdvvv/GMap_search_widget/latest/total?style=for-the-badge)
+![GitHub Release Date](https://img.shields.io/github/release-date/sebdvvvv/GMap_search_widget?style=for-the-badge)
+--> ![GitHub Releases (by Release)](https://img.shields.io/github/downloads/sebdvvvv/GMap_search_widget/total?style=for-the-badge)
+![GitHub Releases](https://img.shields.io/github/downloads/sebdvvvv/GMap_search_widget/latest/total?style=for-the-badge)
 
 > GMAP_search is a super simple tool that puts Google Maps searches right into the Windows task bar.
 <br>
@@ -25,7 +25,7 @@ Support for Directions and Multi-directions by typing `>` in between Locations :
 
 
 <br><br>
-**Download**    - [Version 1.0](https://github.com/sebdvvv/GMap_search_widget/releases/latest)
+**Download**    - [GMap_search.exe](https://github.com/sebdvvvv/GMap_search_widget/releases/latest/download/GMap_search.exe) (Windows, latest version)
 
 
 Have an idea?  Found a bug? [Leave feedback](mailto:sebdvvv@riseup.net) or [submit an issue](https://github.com/sebdvvv/GMap_search_widget/issues)!
